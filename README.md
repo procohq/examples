@@ -1,8 +1,8 @@
 # procohq/examples
 
-**Ready-to-run examples for building payment-enabled AI agents with Proco.**
+**Ready-to-run examples for building with Proco — programmable wallets, settlement, and treasury automation.**
 
-This repo contains practical examples showing how to wire up Proco payments in the most popular agent frameworks — from a single-agent LangChain tool to multi-agent CrewAI workflows with shared budgets.
+Agent frameworks, x402 payments, and capital accounts.
 
 ---
 
